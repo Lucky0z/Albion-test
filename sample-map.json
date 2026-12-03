@@ -1,0 +1,9 @@
+{
+  "mapName": "Mapa de demonstração",
+  "updatedAt": "2026-12-03T12:00:00Z",
+  "entities": [
+    {"kind":"resource","name":"Minério de titânio","x":0.22,"y":0.28,"tier":6,"rarity":"Raro","enchantment":2,"quantity":3,"isVisibleInSource":true},
+    {"kind":"resource","name":"Madeira de cedro","x":0.67,"y":0.34,"tier":5,"rarity":"Incomum","enchantment":1,"quantity":5,"isVisibleInSource":true},
+    {"kind":"player","name":"Jogador visível","x":0.51,"y":0.48,"isVisibleInSource":true}
+  ]
+}
