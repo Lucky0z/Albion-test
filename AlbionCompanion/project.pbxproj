@@ -1,0 +1,29 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+    A10000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {A10000000000000000000002 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = A10000000000000000000010; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = A10000000000000000000003; productRefGroup = A10000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000002,); };
+    A10000000000000000000003 /* Main group */ = {isa = PBXGroup; children = (A10000000000000000000005, A10000000000000000000006, A10000000000000000000007, A10000000000000000000004,); sourceTree = "<group>"; };
+    A10000000000000000000004 /* Products */ = {isa = PBXGroup; children = (A10000000000000000000008,); name = Products; sourceTree = "<group>"; };
+    A10000000000000000000005 /* AlbionCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbionCompanionApp.swift; sourceTree = "<group>"; };
+    A10000000000000000000006 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+    A10000000000000000000007 /* TrackerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerModels.swift; sourceTree = "<group>"; };
+    A10000000000000000000009 /* AlbionCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlbionCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    A10000000000000000000011 /* App sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000021, A10000000000000000000022, A10000000000000000000023,); runOnlyForDeploymentPostprocessing = 0; };
+    A10000000000000000000021 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005; };
+    A10000000000000000000022 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006; };
+    A10000000000000000000023 /* TrackerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007; };
+    A10000000000000000000012 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+    A10000000000000000000013 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+    A10000000000000000000002 /* AlbionCompanion */ = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000014; buildPhases = (A10000000000000000000011, A10000000000000000000012, A10000000000000000000013,); buildRules = (); dependencies = (); name = AlbionCompanion; productName = AlbionCompanion; productReference = A10000000000000000000009; productType = "com.apple.product-type.application"; };
+    A10000000000000000000010 /* Project config list */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000031, A10000000000000000000032,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    A10000000000000000000014 /* Target config list */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000033, A10000000000000000000034,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    A10000000000000000000031 /* Project Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+    A10000000000000000000032 /* Project Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+    A10000000000000000000033 /* Target Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Albion Companion"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zyon.AlbionCompanion; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Debug; };
+    A10000000000000000000034 /* Target Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Albion Companion"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.zyon.AlbionCompanion; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; }; name = Release; };
+  };
+  rootObject = A10000000000000000000001 /* Project object */;
+}
